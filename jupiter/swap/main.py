@@ -50,7 +50,7 @@ class SwapResponse(BaseModel):
     error: Optional[str] = None
 
 
-@mcp.tool(input_model=SwapInput)
+@mcp.tool()
 def jupiter_swap(
     token_in: str, token_out: str, amount: float, tx_sender_pubkey: str
 ) -> SwapResponse:

@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "jupiter-mcp"
+name = "iflow-mcp_darkresearch-jupiter-mcp"
 version = "0.1.0"
 description = "An MCP server for Jupiter swaps using Dialect Blink"
 requires-python = ">=3.10"
@@ -24,9 +24,12 @@ dev = [
     "pytest",
 ]
 
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
 [tool.black]
 line-length = 100
 
 [tool.isort]
 profile = "black"
-line_length = 100 
+line_length = 100

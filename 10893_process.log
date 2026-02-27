@@ -1,0 +1,4 @@
+[2026-02-27 01:45:59] [START] 开始处理项目: https://github.com/darkresearch/dialect-mcps
+[2026-02-27 01:46:01] [OK] 项目分析完成: Python项目, MCP服务端, 使用FastMCP框架
+[2026-02-27 01:47:35] [OK] 本地测试成功: 发现1个工具(jupiter_swap)
+[2026-02-27 01:47:35] [INFO] 测试环境变量: BLINK_CLIENT_KEY=test_key_for_local_testing, BIN_UUID=6874794c-513e-456f-801f-5957a82e068e
